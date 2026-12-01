@@ -9,18 +9,6 @@
     - marius@yeai.de
   licenses:
     - BSD-2-Clause
-- repo: pkgsrc_current
-  srcname: security/cfssl
-  binname: cfssl
-  visiblename: security/cfssl
-  version: 1.7.1
-  origversion: 1.7.1nb2
-  status: outdated
-  summary: CloudFlare PKI toolkit
-  maintainers:
-    - iquiw@netbsd.org
-  categories:
-    - security
 - repo: alpine_edge
   subrepo: testing
   srcname: cfssl
@@ -286,6 +274,18 @@
   version: 1.6.5
   origversion: 1.6.5nb27
   status: outdated
+  summary: CloudFlare PKI toolkit
+  maintainers:
+    - iquiw@netbsd.org
+  categories:
+    - security
+- repo: pkgsrc_current
+  srcname: security/cfssl
+  binname: cfssl
+  visiblename: security/cfssl
+  version: 1.7.2
+  origversion: null
+  status: newest
   summary: CloudFlare PKI toolkit
   maintainers:
     - iquiw@netbsd.org
