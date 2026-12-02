@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,522 · **Forks**: 1,158 · **Open issues**: 581 · **Contributors**: 242
+- **Stars**: 9,527 · **Forks**: 1,157 · **Open issues**: 581 · **Contributors**: 242
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 3 | 2 | 0 | 0 | 2 |
-| last60d | 2026-10-02 | 2 | 7 | 9 | 0 | 3 | 6 |
-| 90d | 2026-09-02 | 3 | 8 | 9 | 1 | 3 | 10 |
-| last180d | 2026-06-04 | 3 | 9 | 12 | 1 | 7 | 10 |
-| 360d | 2025-12-06 | 3 | 11 | 14 | 2 | 8 | 16 |
-| last720d | 2024-12-11 | 3 | 17 | 16 | 5 | 16 | 40 |
+| 30d | 2026-11-02 | 1 | 3 | 2 | 0 | 0 | 2 |
+| last60d | 2026-10-03 | 2 | 7 | 9 | 0 | 3 | 6 |
+| 90d | 2026-09-03 | 3 | 8 | 9 | 1 | 3 | 10 |
+| last180d | 2026-06-05 | 3 | 9 | 12 | 1 | 7 | 10 |
+| 360d | 2025-12-07 | 3 | 11 | 14 | 2 | 8 | 16 |
+| last720d | 2024-12-12 | 3 | 17 | 16 | 5 | 16 | 40 |
 
 ## Release assets
 
@@ -138,7 +138,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **29** distros on [repology.org](https://repology.org/project/cfssl). **6** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
+Reported by **28** distros on [repology.org](https://repology.org/project/cfssl). **6** are ✅ on the latest upstream release, **21** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -157,4 +157,4 @@ Install metadata for cfssl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:12:03Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:29:21Z._
