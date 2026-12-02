@@ -1,14 +1,12 @@
-- repo: nix_stable_25_11
-  srcname: cfssl
+- repo: wikidata
+  srcname: Q60918039
   visiblename: cfssl
-  version: 1.6.5
+  version: 1.7.2
   origversion: null
-  status: outdated
+  status: newest
   summary: Cloudflare's PKI and TLS toolkit
-  maintainers:
-    - marius@yeai.de
   licenses:
-    - BSD-2-Clause
+    - 2-clause BSD License
 - repo: alpine_edge
   subrepo: testing
   srcname: cfssl
@@ -210,6 +208,17 @@
     - marius@yeai.de
   licenses:
     - BSD-2-Clause
+- repo: nix_stable_25_11
+  srcname: cfssl
+  visiblename: cfssl
+  version: 1.6.5
+  origversion: null
+  status: outdated
+  summary: Cloudflare's PKI and TLS toolkit
+  maintainers:
+    - marius@yeai.de
+  licenses:
+    - BSD-2-Clause
 - repo: nix_stable_26_05
   srcname: cfssl
   visiblename: cfssl
@@ -244,17 +253,6 @@
     - ports@openbsd.org
   categories:
     - security
-- repo: parabola
-  subrepo: extra
-  srcname: cfssl
-  binname: cfssl
-  visiblename: cfssl
-  version: 1.6.5
-  origversion: 1.6.5-2
-  status: outdated
-  summary: CloudFlare PKI and TLS toolkit
-  licenses:
-    - BSD-2-Clause
 - repo: pkgsrc_2026_2
   srcname: security/cfssl
   binname: cfssl
@@ -329,12 +327,3 @@
     - orphan@voidlinux.org
   licenses:
     - BSD-2-Clause
-- repo: wikidata
-  srcname: Q60918039
-  visiblename: cfssl
-  version: 1.7.2
-  origversion: null
-  status: newest
-  summary: Cloudflare's PKI and TLS toolkit
-  licenses:
-    - 2-clause BSD License
