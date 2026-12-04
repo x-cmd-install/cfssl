@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,527 · **Forks**: 1,157 · **Open issues**: 581 · **Contributors**: 242
+- **Stars**: 9,529 · **Forks**: 1,158 · **Open issues**: 584 · **Contributors**: 242
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 670 · **Open PRs**: 70 · **Closed issues**: 308 · **Open issues**: 273 · **Commits**: 1587
+- **Releases**: 19 · **Merged PRs**: 670 · **Open PRs**: 72 · **Closed issues**: 308 · **Open issues**: 276 · **Commits**: 1587
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 3 | 2 | 0 | 0 | 2 |
-| last60d | 2026-10-03 | 2 | 7 | 9 | 0 | 3 | 6 |
-| 90d | 2026-09-03 | 3 | 8 | 9 | 1 | 3 | 10 |
-| last180d | 2026-06-05 | 3 | 9 | 12 | 1 | 7 | 10 |
-| 360d | 2025-12-07 | 3 | 11 | 14 | 2 | 8 | 16 |
-| last720d | 2024-12-12 | 3 | 17 | 16 | 5 | 16 | 40 |
+| 30d | 2026-11-04 | 1 | 3 | 4 | 0 | 3 | 2 |
+| last60d | 2026-10-05 | 2 | 6 | 10 | 0 | 6 | 6 |
+| 90d | 2026-09-05 | 3 | 8 | 11 | 1 | 6 | 10 |
+| last180d | 2026-06-07 | 3 | 9 | 14 | 1 | 10 | 10 |
+| 360d | 2025-12-09 | 3 | 11 | 16 | 2 | 11 | 16 |
+| last720d | 2024-12-14 | 3 | 17 | 18 | 5 | 19 | 40 |
 
 ## Release assets
 
@@ -138,7 +138,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **28** distros on [repology.org](https://repology.org/project/cfssl). **6** are ✅ on the latest upstream release, **21** are ⚠️ on an older version.
+Reported by **29** distros on [repology.org](https://repology.org/project/cfssl). **6** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -157,4 +157,4 @@ Install metadata for cfssl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:29:21Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:53:08Z._
