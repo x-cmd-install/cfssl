@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,531 · **Forks**: 1,159 · **Open issues**: 584 · **Contributors**: 241
+- **Stars**: 9,532 · **Forks**: 1,158 · **Open issues**: 584 · **Contributors**: 241
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 3 | 4 | 0 | 3 | 2 |
-| last60d | 2026-10-07 | 1 | 5 | 11 | 0 | 6 | 6 |
-| 90d | 2026-09-07 | 3 | 8 | 12 | 1 | 6 | 10 |
-| last180d | 2026-06-09 | 3 | 9 | 15 | 1 | 10 | 10 |
-| 360d | 2025-12-11 | 3 | 11 | 17 | 2 | 11 | 16 |
-| last720d | 2024-12-16 | 3 | 17 | 19 | 5 | 19 | 40 |
+| 30d | 2026-11-08 | 1 | 3 | 4 | 0 | 3 | 1 |
+| last60d | 2026-10-09 | 1 | 5 | 10 | 0 | 6 | 3 |
+| 90d | 2026-09-09 | 3 | 8 | 12 | 1 | 6 | 10 |
+| last180d | 2026-06-11 | 3 | 9 | 15 | 1 | 10 | 10 |
+| 360d | 2025-12-13 | 3 | 11 | 17 | 2 | 11 | 16 |
+| last720d | 2024-12-18 | 3 | 17 | 19 | 5 | 18 | 40 |
 
 ## Release assets
 
@@ -145,4 +145,4 @@ Install metadata for cfssl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:34:35Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:12:23Z._
