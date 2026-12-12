@@ -1,37 +1,4 @@
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: cfssl
-  binname: cfssl
-  visiblename: cfssl
-  version: 1.6.5
-  origversion: 1.6.5-2
-  status: outdated
-  summary: CloudFlare PKI and TLS toolkit
-  licenses:
-    - BSD-2-Clause
-- repo: nix_stable_24_05
-  srcname: cfssl
-  visiblename: cfssl
-  version: 1.6.5
-  origversion: null
-  status: outdated
-  summary: Cloudflare's PKI and TLS toolkit
-  maintainers:
-    - marius@yeai.de
-  licenses:
-    - BSD-2-Clause
-- repo: nix_stable_24_11
-  srcname: cfssl
-  visiblename: cfssl
-  version: 1.6.5
-  origversion: null
-  status: outdated
-  summary: Cloudflare's PKI and TLS toolkit
-  maintainers:
-    - marius@yeai.de
-  licenses:
-    - BSD-2-Clause
-- repo: nix_stable_25_05
+- repo: nix_stable_25_11
   srcname: cfssl
   visiblename: cfssl
   version: 1.6.5
@@ -83,7 +50,7 @@
   binname: cfssl
   visiblename: security/cfssl
   version: 1.7.2
-  origversion: null
+  origversion: 1.7.2_1
   status: newest
   summary: Cloudflare's PKI and TLS toolkit
   maintainers:
@@ -199,6 +166,50 @@
   summary: CloudFlare PKI and TLS toolkit
   licenses:
     - BSD-2-Clause
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: cfssl
+  binname: cfssl
+  visiblename: cfssl
+  version: 1.6.5
+  origversion: 1.6.5-2
+  status: outdated
+  summary: CloudFlare PKI and TLS toolkit
+  licenses:
+    - BSD-2-Clause
+- repo: nix_stable_24_05
+  srcname: cfssl
+  visiblename: cfssl
+  version: 1.6.5
+  origversion: null
+  status: outdated
+  summary: Cloudflare's PKI and TLS toolkit
+  maintainers:
+    - marius@yeai.de
+  licenses:
+    - BSD-2-Clause
+- repo: nix_stable_24_11
+  srcname: cfssl
+  visiblename: cfssl
+  version: 1.6.5
+  origversion: null
+  status: outdated
+  summary: Cloudflare's PKI and TLS toolkit
+  maintainers:
+    - marius@yeai.de
+  licenses:
+    - BSD-2-Clause
+- repo: nix_stable_25_05
+  srcname: cfssl
+  visiblename: cfssl
+  version: 1.6.5
+  origversion: null
+  status: outdated
+  summary: Cloudflare's PKI and TLS toolkit
+  maintainers:
+    - marius@yeai.de
+  licenses:
+    - BSD-2-Clause
 - repo: nix_stable_26_05
   srcname: cfssl
   visiblename: cfssl
@@ -273,7 +284,7 @@
   binname: cfssl
   visiblename: security/cfssl
   version: 1.7.2
-  origversion: null
+  origversion: 1.7.2nb1
   status: newest
   summary: CloudFlare PKI toolkit
   maintainers:
@@ -327,14 +338,3 @@
   summary: Cloudflare's PKI and TLS toolkit
   licenses:
     - 2-clause BSD License
-- repo: nix_stable_25_11
-  srcname: cfssl
-  visiblename: cfssl
-  version: 1.6.5
-  origversion: null
-  status: outdated
-  summary: Cloudflare's PKI and TLS toolkit
-  maintainers:
-    - marius@yeai.de
-  licenses:
-    - BSD-2-Clause
