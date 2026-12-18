@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,541 · **Forks**: 1,160 · **Open issues**: 585 · **Contributors**: 240
+- **Stars**: 9,541 · **Forks**: 1,161 · **Open issues**: 585 · **Contributors**: 240
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 670 · **Open PRs**: 75 · **Closed issues**: 308 · **Open issues**: 277 · **Commits**: 1587
+- **Releases**: 19 · **Merged PRs**: 670 · **Open PRs**: 76 · **Closed issues**: 308 · **Open issues**: 277 · **Commits**: 1587
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 1 | 6 | 0 | 4 | 0 |
-| last60d | 2026-10-18 | 1 | 4 | 9 | 0 | 6 | 3 |
-| 90d | 2026-09-18 | 3 | 8 | 14 | 1 | 7 | 9 |
-| last180d | 2026-06-20 | 3 | 9 | 16 | 1 | 10 | 10 |
-| 360d | 2025-12-22 | 3 | 11 | 19 | 2 | 12 | 16 |
-| last720d | 2024-12-27 | 3 | 17 | 21 | 5 | 18 | 40 |
+| 30d | 2026-11-18 | 1 | 0 | 7 | 0 | 4 | 0 |
+| last60d | 2026-10-19 | 1 | 4 | 9 | 0 | 5 | 3 |
+| 90d | 2026-09-19 | 3 | 8 | 15 | 1 | 7 | 9 |
+| last180d | 2026-06-21 | 3 | 9 | 17 | 1 | 10 | 10 |
+| 360d | 2025-12-23 | 3 | 11 | 20 | 2 | 12 | 16 |
+| last720d | 2024-12-28 | 3 | 17 | 22 | 5 | 18 | 40 |
 
 ## Release assets
 
@@ -145,4 +145,4 @@ Install metadata for cfssl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:10:34Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:16:26Z._
