@@ -1,3 +1,33 @@
+- repo: homebrew
+  srcname: cfssl
+  visiblename: cfssl
+  version: 1.7.2
+  origversion: null
+  status: newest
+  summary: CloudFlare's PKI toolkit
+- repo: homebrew
+  srcname: cfssl
+  visiblename: cfssl
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: CloudFlare's PKI toolkit
+- repo: rosa_13
+  subrepo: contrib/release
+  srcname: cfssl
+  binnames:
+    - cfssl
+  visiblename: cfssl
+  version: 1.6.5
+  origversion: 1.6.5-1
+  status: outdated
+  summary: Cloudflare's PKI and TLS toolkit
+  maintainers:
+    - a.proklov@rosa.ru
+  licenses:
+    - BSD
+  categories:
+    - Development/Other
 - repo: alpine_edge
   subrepo: testing
   srcname: cfssl
@@ -11,6 +41,22 @@
     - michal@polanski.me
   licenses:
     - BSD-2-Clause
+- repo: altsisyphus
+  srcname: cfssl
+  binnames:
+    - cfssl
+    - cfssl-debuginfo
+  visiblename: cfssl
+  version: 1.7.2
+  origversion: 1.7.2-alt1
+  status: newest
+  summary: Cloudflare's PKI and TLS toolkit
+  maintainers:
+    - dmaks@altlinux.org
+  licenses:
+    - BSD-2-Clause
+  categories:
+    - Security/Networking
 - repo: arch
   subrepo: extra
   srcname: cfssl
@@ -71,20 +117,6 @@
   origversion: null
   status: outdated
   summary: Cloudflare's PKI and TLS toolkit
-- repo: homebrew
-  srcname: cfssl
-  visiblename: cfssl
-  version: 1.7.2
-  origversion: null
-  status: newest
-  summary: CloudFlare's PKI toolkit
-- repo: homebrew
-  srcname: cfssl
-  visiblename: cfssl
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: CloudFlare's PKI toolkit
 - repo: liguros_stable
   srcname: app-crypt/cfssl
   visiblename: app-crypt/cfssl
@@ -291,22 +323,6 @@
     - iquiw@netbsd.org
   categories:
     - security
-- repo: rosa_13
-  subrepo: contrib/release
-  srcname: cfssl
-  binnames:
-    - cfssl
-  visiblename: cfssl
-  version: 1.6.5
-  origversion: 1.6.5-1
-  status: outdated
-  summary: Cloudflare's PKI and TLS toolkit
-  maintainers:
-    - a.proklov@rosa.ru
-  licenses:
-    - BSD
-  categories:
-    - Development/Other
 - repo: scoop
   subrepo: extras
   binname: cfssl
