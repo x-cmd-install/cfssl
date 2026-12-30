@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,541 · **Forks**: 1,167 · **Open issues**: 585 · **Contributors**: 241
+- **Stars**: 9,541 · **Forks**: 1,168 · **Open issues**: 585 · **Contributors**: 242
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 19 | 0 | 4 | 0 |
-| last60d | 2026-10-30 | 1 | 3 | 21 | 0 | 4 | 2 |
-| 90d | 2026-09-30 | 3 | 7 | 28 | 1 | 7 | 7 |
-| last180d | 2026-07-02 | 3 | 9 | 30 | 1 | 9 | 10 |
-| 360d | 2026-01-03 | 3 | 11 | 33 | 2 | 12 | 16 |
-| last720d | 2025-01-08 | 3 | 17 | 35 | 5 | 18 | 40 |
+| 30d | 2026-11-30 | 0 | 0 | 19 | 0 | 4 | 0 |
+| last60d | 2026-10-31 | 1 | 3 | 21 | 0 | 4 | 2 |
+| 90d | 2026-10-01 | 2 | 7 | 28 | 1 | 7 | 7 |
+| last180d | 2026-07-03 | 3 | 9 | 30 | 1 | 9 | 10 |
+| 360d | 2026-01-04 | 3 | 11 | 33 | 2 | 12 | 16 |
+| last720d | 2025-01-09 | 3 | 17 | 35 | 5 | 18 | 40 |
 
 ## Release assets
 
@@ -136,18 +136,6 @@ Lowest-scoring checks:
 | [multirootca_1.7.2_linux_s390x](https://github.com/cloudflare/cfssl/releases/download/v1.7.2/multirootca_1.7.2_linux_s390x) | 15.6 MiB | `other` |
 | [multirootca_1.7.2_windows_amd64.exe](https://github.com/cloudflare/cfssl/releases/download/v1.7.2/multirootca_1.7.2_windows_amd64.exe) | 15.5 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **29** distros on [repology.org](https://repology.org/project/cfssl). **6** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.6.5` | ⚠️ outdated |
-| Homebrew | `1.7.2` | ✅ latest |
-| Nix unstable | `1.6.5` | ⚠️ outdated |
-| Void | `1.6.5` | ⚠️ outdated |
-| Alpine edge | `1.6.5` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for cfssl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `cfssl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -157,4 +145,4 @@ Install metadata for cfssl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:58:29Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:10:59Z._
