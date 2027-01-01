@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 12916328,
       "digest": "sha256:24dd830c40bce660002949bfbaa74fcc7dbccfebced7736eeddff62ba240f3e8",
-      "download_count": 78,
+      "download_count": 80,
       "created_at": "2026-11-19T18:38:23Z",
       "updated_at": "2026-11-19T18:38:25Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-bundle_1.7.2_darwin_amd64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 12812448,
       "digest": "sha256:da23acaf5e01b7fa463cd987de62e9697aa3a4dec421626449777100644503a3",
-      "download_count": 405,
+      "download_count": 417,
       "created_at": "2026-11-19T18:38:23Z",
       "updated_at": "2026-11-19T18:38:26Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-bundle_1.7.2_linux_amd64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 12058784,
       "digest": "sha256:eafd32510e9d76d088e9acd8cf381349b3c6d8e0fddc3041ba2afbb346a9d1e7",
-      "download_count": 136,
+      "download_count": 137,
       "created_at": "2026-11-19T18:38:30Z",
       "updated_at": "2026-11-19T18:38:36Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-bundle_1.7.2_linux_arm64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 13168128,
       "digest": "sha256:25ae37bd93862e4b097481e0e61b9fc42398e086d7098f96864940cc860896bf",
-      "download_count": 285,
+      "download_count": 286,
       "created_at": "2026-11-19T18:38:58Z",
       "updated_at": "2026-11-19T18:39:00Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-bundle_1.7.2_windows_amd64.exe"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 12820640,
       "digest": "sha256:827ae7ef70217fce203184afa6990d92d5a09fba04276dca9e60ad33088b641b",
-      "download_count": 411,
+      "download_count": 421,
       "created_at": "2026-11-19T18:38:26Z",
       "updated_at": "2026-11-19T18:38:27Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-certinfo_1.7.2_linux_amd64"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 13377696,
       "digest": "sha256:1ca0f2fc40af15764c782a98e5a229d30535323133260ef6ca12a8f5b05690e8",
-      "download_count": 337,
+      "download_count": 347,
       "created_at": "2026-11-19T18:38:32Z",
       "updated_at": "2026-11-19T18:38:33Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-newkey_1.7.2_linux_amd64"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 13136032,
       "digest": "sha256:efbf3de4056d960a50c97e33f98fe199ceb1103db009ae929bd1a9f523f42f94",
-      "download_count": 303,
+      "download_count": 312,
       "created_at": "2026-11-19T18:38:34Z",
       "updated_at": "2026-11-19T18:38:35Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-scan_1.7.2_linux_amd64"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 12386464,
       "digest": "sha256:a4d37e46ada70034fcd3f1eb2bdc24c8580f8a965ed2eb8e9a1a861a28d2ff46",
-      "download_count": 70,
+      "download_count": 71,
       "created_at": "2026-11-19T18:38:39Z",
       "updated_at": "2026-11-19T18:38:41Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-scan_1.7.2_linux_arm64"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 13631648,
       "digest": "sha256:98f58a2a59c4acf1cbaa8b08cfa8438e4058a39a69ee112717a9860466a3815d",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-11-19T18:38:36Z",
       "updated_at": "2026-11-19T18:38:39Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-scan_1.7.2_linux_s390x"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 10224320,
       "digest": "sha256:a17d70b5b6a1127f2687225bb978b88c44e3e5aa396514ee213ff444a614c7ab",
-      "download_count": 88,
+      "download_count": 113,
       "created_at": "2026-11-19T18:38:35Z",
       "updated_at": "2026-11-19T18:38:35Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssljson_1.7.2_darwin_amd64"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 10158240,
       "digest": "sha256:2575d36f3a5b7ee458ae438cdf653689fdb1d5000de475ce93de483e76ec9d1c",
-      "download_count": 6714,
+      "download_count": 6944,
       "created_at": "2026-11-19T18:38:40Z",
       "updated_at": "2026-11-19T18:38:41Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssljson_1.7.2_linux_amd64"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 9568416,
       "digest": "sha256:664e4440616c900868fa26a2e9b809e4b81484f50e4291fd014bba50b8fb8aa9",
-      "download_count": 1362,
+      "download_count": 1391,
       "created_at": "2026-11-19T18:38:40Z",
       "updated_at": "2026-11-19T18:38:42Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssljson_1.7.2_linux_arm64"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 10551456,
       "digest": "sha256:6baac6bb338e4fbeee2468948a2698bbd35d4b6a34869abd9afe5ad320d23202",
-      "download_count": 54,
+      "download_count": 56,
       "created_at": "2026-11-19T18:38:43Z",
       "updated_at": "2026-11-19T18:38:45Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssljson_1.7.2_linux_s390x"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 10435584,
       "digest": "sha256:7aae47f2dfc7ae108a0b9fd54ee513b1880023c7209472ec804ae542000be4aa",
-      "download_count": 412,
+      "download_count": 413,
       "created_at": "2026-11-19T18:39:01Z",
       "updated_at": "2026-11-19T18:39:03Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssljson_1.7.2_windows_amd64.exe"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 6267,
       "digest": "sha256:ce87c93e4c05a62e34c0268953da8cf7d9905f482876c2269b4fb0e830a7be97",
-      "download_count": 968,
+      "download_count": 1006,
       "created_at": "2026-11-19T18:39:04Z",
       "updated_at": "2026-11-19T18:39:04Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_checksums.txt"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 17431336,
       "digest": "sha256:6d2fb8559421a7750de10022d68bd903fd36abe917e58077beac5bf716e56700",
-      "download_count": 55,
+      "download_count": 80,
       "created_at": "2026-11-19T18:38:23Z",
       "updated_at": "2026-11-19T18:38:26Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_darwin_amd64"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 16412802,
       "digest": "sha256:ca2c769179bd3034d40c7fb1a7d632a684274aa4cc85e6e74b2703e68e1713b7",
-      "download_count": 183,
+      "download_count": 204,
       "created_at": "2026-11-19T18:38:27Z",
       "updated_at": "2026-11-19T18:38:29Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_darwin_arm64"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 15749280,
       "digest": "sha256:1b48416f782180ba3b9bb5ac5be2612a430008d0455a108149db26b0a94ad200",
-      "download_count": 7113,
+      "download_count": 7609,
       "created_at": "2026-11-19T18:38:23Z",
       "updated_at": "2026-11-19T18:38:26Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_linux_amd64"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 14745760,
       "digest": "sha256:2cac637448ff67eb4d81a8305ada466fa5fb14c4ec1eef6d31794722c3f1860c",
-      "download_count": 1875,
+      "download_count": 2106,
       "created_at": "2026-11-19T18:38:30Z",
       "updated_at": "2026-11-19T18:38:32Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_linux_arm64"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 15073440,
       "digest": "sha256:b058d0b1440b13fc7788a5a0c6f4c3d517de14f964ec65b05af985a06952d785",
-      "download_count": 23,
+      "download_count": 25,
       "created_at": "2026-11-19T18:38:37Z",
       "updated_at": "2026-11-19T18:38:40Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_linux_armv6"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 16318624,
       "digest": "sha256:2491a04fb9da79e6e52be7ff7f9af01f2b87c8817506ed520f1c777bafba5c94",
-      "download_count": 51,
+      "download_count": 53,
       "created_at": "2026-11-19T18:38:26Z",
       "updated_at": "2026-11-19T18:38:29Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_linux_s390x"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 16222720,
       "digest": "sha256:9e2776462648558893481553543a6ff30eea01c3654d65fe9b9cd5b5299a60c5",
-      "download_count": 720,
+      "download_count": 731,
       "created_at": "2026-11-19T18:38:47Z",
       "updated_at": "2026-11-19T18:38:50Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_windows_amd64.exe"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 6774944,
       "digest": "sha256:41244f5d3d6a62972ce1185d658b0f104f542ad3db0c80373ea1aa3a56865b4e",
-      "download_count": 298,
+      "download_count": 307,
       "created_at": "2026-11-19T18:38:41Z",
       "updated_at": "2026-11-19T18:38:42Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/mkbundle_1.7.2_linux_amd64"
@@ -2191,7 +2191,7 @@
       "state": "uploaded",
       "size": 15806624,
       "digest": "sha256:0013a5d0a4df3a0b263d596a1ff7e524eb15f4934582ce96ceb79ecb4ec88f96",
-      "download_count": 311,
+      "download_count": 320,
       "created_at": "2026-11-19T18:38:42Z",
       "updated_at": "2026-11-19T18:38:45Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/multirootca_1.7.2_linux_amd64"
@@ -2407,7 +2407,7 @@
       "state": "uploaded",
       "size": 16288768,
       "digest": "sha256:917be9df6025fd96304755d0a5b51a189b6f5fa2577e5ad4d1cd68755383ea8a",
-      "download_count": 187,
+      "download_count": 188,
       "created_at": "2026-11-19T18:39:03Z",
       "updated_at": "2026-11-19T18:39:05Z",
       "browser_download_url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/multirootca_1.7.2_windows_amd64.exe"
